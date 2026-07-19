@@ -1,0 +1,35 @@
+# Dependencies
+node_modules/
+
+# Build output
+dist/
+android/app/src/main/assets/public/
+android/app/src/main/assets/capacitor.config.json
+android/app/src/main/assets/capacitor.plugins.json
+android/app/build/
+android/app/release/
+android/.gradle/
+android/build/
+android/local.properties
+
+# Env / secrets
+.env
+.env.local
+.env.production
+.env*.local
+
+# Android signing
+*.jks
+*.keystore
+keystore.properties
+android/keystore.properties
+
+# Vercel
+.vercel
+
+# OS
+.DS_Store
+
+# Editor
+.idea/
+.vscode/

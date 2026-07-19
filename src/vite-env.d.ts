@@ -1,0 +1,18 @@
+/// <reference types="vite/client" />
+
+interface Window {
+  Telegram?: {
+    WebApp: {
+      ready(): void
+      expand(): void
+    }
+  }
+}
+
+interface ImportMetaEnv {
+  readonly VITE_API_BASE?: string
+}
+
+interface ImportMeta {
+  readonly env: ImportMetaEnv
+}

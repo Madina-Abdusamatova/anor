@@ -1,0 +1,13 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(npm --version)",
+      "Bash(mkdir -p \"/Users/madinaabdusamatova/Anor Qizlar/src/data\" \"/Users/madinaabdusamatova/Anor Qizlar/src/utils\" \"/Users/madinaabdusamatova/Anor Qizlar/src/hooks\" \"/Users/madinaabdusamatova/Anor Qizlar/src/components\")",
+      "Bash(npm install *)",
+      "Bash(npm run *)",
+      "Bash(curl -s http://localhost:5173)",
+      "Bash(mkdir -p \"/Users/madinaabdusamatova/Anor Qizlar/.claude\")",
+      "mcp__Claude_Preview__preview_start"
+    ]
+  }
+}
